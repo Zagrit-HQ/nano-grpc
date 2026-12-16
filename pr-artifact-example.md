@@ -1,3 +1,3 @@
 # PR artifact example
 
-Sample revision 1.
+Sample revision 2.
